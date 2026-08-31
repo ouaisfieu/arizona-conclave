@@ -1,0 +1,257 @@
+{
+  "_meta": {
+    "avertissement": "Les chiffres par personne sont calculés par ce site. Ils aident à comprendre. Ils ne sont pas dans les documents officiels.",
+    "population": "11 millions et 900 mille"
+  },
+  "tuiles": [
+    {
+      "valeur": "10 milliards",
+      "unite": "d'euros",
+      "picto": "piece",
+      "phrases": [
+        "C'est l'effort que le gouvernement veut faire.",
+        "Il veut le faire avant la fin de 2029.",
+        "Cela fait environ 840 euros par personne."
+      ],
+      "attention": "Ce n'est pas une coupe de 10 milliards en 1 seule fois. C'est un effort réparti sur 3 ans.",
+      "statut": "decide",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "valeur": "7,7 milliards",
+      "unite": "d'euros",
+      "picto": "regle",
+      "phrases": [
+        "C'est le minimum demandé par l'Union européenne.",
+        "C'est le dépassement de la limite de dépenses.",
+        "Le gouvernement a choisi de faire plus."
+      ],
+      "attention": "Ce n'est pas le trou du budget. C'est un dépassement de limite.",
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "valeur": "35 milliards",
+      "unite": "d'euros",
+      "picto": "trou",
+      "phrases": [
+        "C'est le trou du budget en 2027.",
+        "C'est pour toute la Belgique, en 1 an.",
+        "Cela fait environ 3 000 euros par personne."
+      ],
+      "attention": "Ce trou ne disparaît pas avec l'effort de 10 milliards.",
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "valeur": "1,13 euro",
+      "unite": "de dette pour 1 euro gagné",
+      "picto": "dette",
+      "phrases": [
+        "La Belgique doit plus d'argent qu'elle n'en gagne en 1 an.",
+        "En 2027, elle doit 1 euro et 13 centimes pour chaque euro gagné.",
+        "Cette dette continue de monter."
+      ],
+      "attention": "Une dette n'est pas une somme à trouver cette année. C'est un total accumulé.",
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "graphiques": [
+    {
+      "id": "dette",
+      "titre": "La dette de la Belgique monte",
+      "question": "Combien la Belgique doit-elle, pour chaque euro qu'elle gagne en 1 an ?",
+      "explication": [
+        "Chaque année, l'État dépense plus qu'il ne gagne.",
+        "Il emprunte la différence.",
+        "La dette grandit donc chaque année."
+      ],
+      "unite": "euros de dette pour 1 euro gagné en 1 an",
+      "max": 130,
+      "series": [
+        {
+          "label": "2026",
+          "valeur": 110.7,
+          "texte": "1 euro et 11 centimes"
+        },
+        {
+          "label": "2027",
+          "valeur": 112.7,
+          "texte": "1 euro et 13 centimes"
+        },
+        {
+          "label": "2031",
+          "valeur": 122.6,
+          "texte": "1 euro et 23 centimes"
+        }
+      ],
+      "conclusion": [
+        "En 5 ans, la dette monte de 12 centimes par euro gagné.",
+        "C'est le calcul si le gouvernement ne change rien."
+      ],
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ],
+      "parts": false
+    },
+    {
+      "id": "interets",
+      "titre": "Les intérêts coûtent de plus en plus cher",
+      "question": "Combien l'État paie-t-il chaque année, juste pour les intérêts de sa dette ?",
+      "explication": [
+        "Quand l'État emprunte, il doit payer des intérêts.",
+        "Cet argent ne sert ni aux soins, ni aux écoles, ni aux pensions.",
+        "Il sert seulement à payer le prix de l'emprunt."
+      ],
+      "unite": "milliards d'euros par an",
+      "max": 20,
+      "series": [
+        {
+          "label": "2026",
+          "valeur": 12.5,
+          "texte": "12 milliards et 500 millions",
+          "par_personne": "environ 1 050 euros par personne"
+        },
+        {
+          "label": "2027",
+          "valeur": 14.6,
+          "texte": "14 milliards et 600 millions",
+          "par_personne": "environ 1 250 euros par personne"
+        },
+        {
+          "label": "2029",
+          "valeur": 18.6,
+          "texte": "18 milliards et 600 millions",
+          "par_personne": "environ 1 550 euros par personne"
+        }
+      ],
+      "conclusion": [
+        "En 3 ans, les intérêts augmentent de 6 milliards d'euros par an.",
+        "C'est la raison principale de l'effort demandé."
+      ],
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ],
+      "parts": false
+    },
+    {
+      "id": "trou",
+      "titre": "Le trou du budget se creuse",
+      "question": "Combien manque-t-il chaque année à l'État fédéral et à la sécurité sociale ?",
+      "explication": [
+        "Ce chiffre compare ce que l'État gagne et ce qu'il dépense.",
+        "C'est le calcul si le gouvernement ne change rien."
+      ],
+      "unite": "milliards d'euros par an",
+      "max": 46,
+      "series": [
+        {
+          "label": "2026",
+          "valeur": 25.7,
+          "texte": "25 milliards et 700 millions"
+        },
+        {
+          "label": "2027",
+          "valeur": 30.3,
+          "texte": "30 milliards et 300 millions"
+        },
+        {
+          "label": "2031",
+          "valeur": 44.5,
+          "texte": "44 milliards et 500 millions"
+        }
+      ],
+      "conclusion": [
+        "Sans décision, le trou est presque 2 fois plus grand en 2031.",
+        "C'est ce que le conclave doit éviter."
+      ],
+      "statut": "decide",
+      "sources": [
+        "S03"
+      ],
+      "parts": false
+    },
+    {
+      "id": "securite-sociale",
+      "titre": "Où va l'argent de la sécurité sociale",
+      "question": "En 2026, la sécurité sociale dépense 147 milliards d'euros. Pour quoi ?",
+      "explication": [
+        "La sécurité sociale paie les pensions, les soins et les indemnités.",
+        "C'est le plus gros poste du budget de l'État."
+      ],
+      "unite": "milliards d'euros en 2026",
+      "max": 80,
+      "series": [
+        {
+          "label": "Pensions",
+          "valeur": 73,
+          "texte": "environ 73 milliards",
+          "part": "la moitié"
+        },
+        {
+          "label": "Soins de santé",
+          "valeur": 41.3,
+          "texte": "41 milliards et 300 millions",
+          "part": "un peu plus d'un quart"
+        },
+        {
+          "label": "Maladie et invalidité",
+          "valeur": 15.9,
+          "texte": "15 milliards et 900 millions",
+          "part": "un peu plus d'un dixième"
+        },
+        {
+          "label": "Le reste",
+          "valeur": 17.1,
+          "texte": "environ 17 milliards",
+          "part": "un peu plus d'un dixième"
+        }
+      ],
+      "conclusion": [
+        "Les pensions et les soins prennent presque 8 euros sur 10.",
+        "On ne peut pas beaucoup économiser sans y toucher."
+      ],
+      "statut": "decide",
+      "sources": [
+        "S06"
+      ],
+      "parts": true
+    }
+  ],
+  "attention_double_comptage": {
+    "titre": "3 chiffres qu'il ne faut pas additionner",
+    "phrases": [
+      "Vous allez entendre beaucoup de chiffres.",
+      "Ils ne mesurent pas la même chose.",
+      "Il ne faut pas les additionner."
+    ],
+    "lignes": [
+      {
+        "chiffre": "7,7 milliards",
+        "cest": "un dépassement de la limite européenne, sur 5 ans",
+        "ce_nest_pas": "le trou d'une année"
+      },
+      {
+        "chiffre": "10 milliards",
+        "cest": "un objectif politique, à atteindre avant fin 2029",
+        "ce_nest_pas": "une coupe faite en 2027"
+      },
+      {
+        "chiffre": "35 milliards",
+        "cest": "le trou de toute la Belgique en 2027",
+        "ce_nest_pas": "une somme qui va baisser de 10 milliards"
+      }
+    ]
+  }
+}

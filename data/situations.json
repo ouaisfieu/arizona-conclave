@@ -1,0 +1,1021 @@
+{
+  "_meta": {
+    "description": "Ce qui peut changer, situation de vie par situation de vie. Écrit en FALC."
+  },
+  "situations": [
+    {
+      "id": "vous-travaillez",
+      "titre": "Vous avez un travail",
+      "picto": "travail",
+      "resume": [
+        "Votre temps de travail change.",
+        "Votre salaire peut monter moins vite qu'avant.",
+        "Vous pouvez faire plus d'heures supplémentaires sans payer d'impôt."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Votre augmentation d'index est limitée",
+          "quand": "Depuis 2026. La règle s'arrête en 2028.",
+          "phrases": [
+            "En Belgique, les salaires montent quand les prix montent.",
+            "On appelle cela l'index.",
+            "Depuis 2026, il y a une nouvelle règle.",
+            "Cela concerne les salaires de plus de 4 000 euros brut par mois.",
+            "Pour ces salaires, l'augmentation est une somme fixe.",
+            "Ce n'est plus un pourcentage.",
+            "L'argent économisé va à l'État."
+          ],
+          "mots": [
+            "index",
+            "index-centimes"
+          ],
+          "sources": [
+            "S07",
+            "S11"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Vous pouvez faire 360 heures supplémentaires par an",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Votre patron peut vous demander jusqu'à 360 heures supplémentaires par an.",
+            "Il ne doit plus donner de raison précise.",
+            "Pour 240 de ces heures, vous gardez tout l'argent.",
+            "Vous ne payez ni impôt ni cotisation sur ces 240 heures.",
+            "Dans l'horeca, la limite est de 450 heures.",
+            "Dans l'horeca, 360 heures sont sans impôt."
+          ],
+          "mots": [
+            "cotisation"
+          ],
+          "sources": [
+            "S12"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Le travail de nuit est plus facile pour les patrons",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Avant, le travail de nuit était interdit, sauf exception.",
+            "Cette interdiction de principe est supprimée.",
+            "La nuit commence maintenant à 20 heures.",
+            "Dans le commerce en ligne, elle commence à 23 heures.",
+            "Si vous travaillez déjà la nuit, vous gardez vos primes."
+          ],
+          "mots": [],
+          "sources": [
+            "S12"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Un contrat peut être beaucoup plus court",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Avant, un temps partiel devait faire au moins 1 tiers d'un temps plein.",
+            "Maintenant, il peut faire seulement 1 dixième.",
+            "Le gouvernement dit que cela aide les étudiants et les pensionnés.",
+            "Les syndicats disent que cela crée des emplois trop petits."
+          ],
+          "mots": [
+            "syndicat"
+          ],
+          "sources": [
+            "S12"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Votre temps de travail pourra être calculé sur 1 an",
+          "quand": "Décidé le 18 juillet 2026. Pas encore fini.",
+          "phrases": [
+            "Aujourd'hui, on compte 38 heures par semaine.",
+            "Demain, on pourra compter 38 heures en moyenne sur 12 mois.",
+            "Certaines semaines pourront aller jusqu'à 48 heures.",
+            "Vous devez donner votre accord.",
+            "Votre salaire reste le même chaque mois.",
+            "Les syndicats et les patrons doivent encore donner leur avis."
+          ],
+          "mots": [],
+          "sources": [
+            "S13"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Vous avez 5 jours de congé en plus par enfant",
+          "quand": "Décidé le 18 juillet 2026. Pour les naissances depuis janvier 2026.",
+          "phrases": [
+            "Ce congé s'appelle le crédit familial.",
+            "Il donne 5 jours par enfant.",
+            "Vous pouvez les prendre en 1 fois ou séparément.",
+            "Vous avez 1 an après la naissance pour les prendre.",
+            "Le montant payé n'est pas encore fixé."
+          ],
+          "mots": [],
+          "sources": [
+            "S13"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Les avantages des heures supplémentaires pourraient être réduits",
+          "quand": "Une étude devait être finie fin 2026.",
+          "phrases": [
+            "L'État étudie les avantages fiscaux sur les heures supplémentaires.",
+            "Il étudie aussi ceux sur le travail de nuit.",
+            "Cette étude s'appelle une revue de dépenses.",
+            "Au 31 août 2026, le rapport n'était pas publié."
+          ],
+          "mots": [
+            "spending-review"
+          ],
+          "sources": [
+            "S09"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Les flexi-jobs pourraient changer",
+          "quand": "Proposé le 14 juillet 2026.",
+          "phrases": [
+            "Le ministre du Budget veut revoir les flexi-jobs.",
+            "Ce système a coûté environ 500 millions d'euros en 2025.",
+            "C'est une idée du CD&V.",
+            "Le gouvernement n'a pas encore décidé."
+          ],
+          "mots": [
+            "flexi-job"
+          ],
+          "sources": [
+            "S10"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas si l'index va encore changer",
+          "phrases": [
+            "Le gouvernement a déjà touché à l'index en 2026.",
+            "Certains partis veulent aller plus loin.",
+            "D'autres partis disent non.",
+            "Rien n'est décidé au 31 août 2026."
+          ],
+          "mots": [
+            "index"
+          ],
+          "sources": [
+            "S14"
+          ]
+        }
+      ],
+      "sources": [
+        "S07",
+        "S11",
+        "S12",
+        "S13",
+        "S09",
+        "S10",
+        "S14"
+      ]
+    },
+    {
+      "id": "vous-cherchez-du-travail",
+      "titre": "Vous cherchez un travail",
+      "picto": "recherche-travail",
+      "resume": [
+        "Le chômage ne dure plus toute la vie.",
+        "Après le chômage, beaucoup de gens vont au CPAS.",
+        "Les CPAS n'ont pas assez d'argent pour tout le monde."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Le chômage est limité dans le temps",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Avant, on pouvait recevoir le chômage sans limite de durée.",
+            "Maintenant, il y a une limite.",
+            "Quand le chômage s'arrête, il faut chercher une autre solution."
+          ],
+          "mots": [
+            "chomage"
+          ],
+          "sources": [
+            "S03"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Beaucoup de gens vont passer au CPAS",
+          "quand": "Effet complet en 2027.",
+          "phrases": [
+            "Le CPAS est un service de votre commune.",
+            "Il paie le revenu d'intégration.",
+            "En 2027, cela coûtera 905 millions d'euros aux CPAS.",
+            "L'État fédéral a prévu seulement 300 millions.",
+            "Il manque donc 605 millions d'euros.",
+            "Les communes devront trouver cet argent."
+          ],
+          "mots": [
+            "cpas",
+            "revenu-integration"
+          ],
+          "sources": [
+            "S03",
+            "S15"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "En Wallonie, le Forem aide moins de personnes",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Le Forem accompagne les gens qui cherchent un travail.",
+            "Il y a maintenant 3 portes d'entrée.",
+            "Elles dépendent de votre âge.",
+            "Elles dépendent aussi du temps que vous êtes au chômage."
+          ],
+          "mots": [],
+          "sources": [
+            "S16"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "En Wallonie, les emplois aidés diminuent",
+          "quand": "Budget wallon 2026.",
+          "phrases": [
+            "Les aides à l'emploi s'appellent les APE.",
+            "Elles paient une partie du salaire dans les communes et les associations.",
+            "Ces aides baissent de 83 millions et 700 mille euros.",
+            "Les provinces et les zones de police perdent tout."
+          ],
+          "mots": [],
+          "sources": [
+            "S16"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Le gouvernement veut 8 personnes sur 10 au travail",
+          "quand": "Objectif pour 2029.",
+          "phrases": [
+            "Aujourd'hui, environ 7 personnes sur 10 travaillent entre 20 et 64 ans.",
+            "Le gouvernement veut arriver à 8 sur 10.",
+            "Cela veut dire environ 530 000 personnes en plus au travail.",
+            "Personne ne sait comment y arriver."
+          ],
+          "mots": [],
+          "sources": [
+            "S17"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas si l'État aidera plus les CPAS",
+          "phrases": [
+            "Les mesures pour aider les CPAS ne sont pas encore votées.",
+            "Le conclave peut en décider.",
+            "Il peut aussi ne rien décider."
+          ],
+          "mots": [
+            "cpas"
+          ],
+          "sources": [
+            "S03"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas combien de gens retrouveront un travail",
+          "phrases": [
+            "Perdre une allocation ne veut pas dire trouver un travail.",
+            "La Cour des comptes dit que ces calculs sont souvent trop optimistes."
+          ],
+          "mots": [
+            "cour-des-comptes"
+          ],
+          "sources": [
+            "S18"
+          ]
+        }
+      ],
+      "sources": [
+        "S03",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "id": "vous-etes-malade",
+      "titre": "Vous êtes malade depuis longtemps",
+      "picto": "sante",
+      "resume": [
+        "Vous serez contrôlé plus souvent.",
+        "On regardera ce que vous pouvez encore faire.",
+        "Vous paierez un peu plus chez le médecin."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "On regarde ce que vous pouvez encore faire",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Avant, le médecin regardait ce que vous ne pouviez plus faire.",
+            "Maintenant, il regarde aussi ce que vous pouvez encore faire.",
+            "Le but est de vous proposer un autre travail.",
+            "Par exemple un travail moins dur physiquement."
+          ],
+          "mots": [
+            "invalidite"
+          ],
+          "sources": [
+            "S19"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Votre dossier sera revu chaque année",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Un médecin regardera votre dossier chaque année.",
+            "Le gouvernement veut 17 pour 100 de sorties d'invalidité en plus.",
+            "Les mutuelles seront contrôlées.",
+            "Si une mutuelle suit mal les gens, elle perdra de l'argent."
+          ],
+          "mots": [
+            "mutuelle",
+            "invalidite"
+          ],
+          "sources": [
+            "S19"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Vous pouvez voir un psychologue plus facilement",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Le plan s'appelle le Plan Phénix.",
+            "L'État paie plus de séances chez le psychologue.",
+            "6 séances rapides réduisent beaucoup les absences.",
+            "Sur 100 personnes en invalidité, 38 ont un problème de santé mentale."
+          ],
+          "mots": [],
+          "sources": [
+            "S19",
+            "S20"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Votre patron peut devoir payer plus",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Certaines entreprises rendent beaucoup de gens malades.",
+            "Ces entreprises paieront une contribution.",
+            "L'argent servira à contrôler et à aider."
+          ],
+          "mots": [],
+          "sources": [
+            "S19"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Vous payez un peu plus chez le médecin",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "La partie que vous payez s'appelle le ticket modérateur.",
+            "Ce ticket augmente.",
+            "Les montants exacts seront fixés plus tard."
+          ],
+          "mots": [
+            "ticket-moderateur"
+          ],
+          "sources": [
+            "S21"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Une franchise de 500 euros a été calculée",
+          "quand": "Calcul publié le 18 août 2026.",
+          "phrases": [
+            "L'INAMI a calculé une nouvelle idée.",
+            "Vous paieriez les 500 premiers euros de soins vous-même.",
+            "Cela rapporterait 4 milliards et 700 millions d'euros.",
+            "Avec une protection pour les petits revenus, cela rapporterait 3 milliards et 600 millions.",
+            "Le ministre de la Santé a dit non.",
+            "Un député du MR a dit non aussi.",
+            "Ce n'est donc pas un projet du gouvernement."
+          ],
+          "mots": [
+            "franchise",
+            "bim"
+          ],
+          "sources": [
+            "S22",
+            "S23"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Le statut BIM pourrait changer",
+          "quand": "Idée discutée en 2026.",
+          "phrases": [
+            "Le statut BIM protège les gens à petit revenu.",
+            "Avec ce statut, vous payez moins cher chez le médecin.",
+            "Certains partis veulent en revoir les règles.",
+            "Rien n'est décidé."
+          ],
+          "mots": [
+            "bim"
+          ],
+          "sources": [
+            "S23"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas si les contrôles vont aider",
+          "phrases": [
+            "Un contrôle peut aider à retrouver un travail adapté.",
+            "Un contrôle peut aussi faire perdre un revenu sans rien proposer.",
+            "Cela dépendra des moyens donnés aux médecins et aux mutuelles."
+          ],
+          "mots": [],
+          "sources": [
+            "S18"
+          ]
+        }
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S18"
+      ]
+    },
+    {
+      "id": "vous-etes-pensionne",
+      "titre": "Vous êtes pensionné",
+      "picto": "personne-agee",
+      "resume": [
+        "Les petites pensions sont protégées.",
+        "Les pensions de plus de 2 000 euros perdent un avantage.",
+        "Rien de neuf n'est décidé pour le moment."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Les petites pensions sont protégées",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Le gouvernement a promis de protéger les petites pensions.",
+            "La première année de travail des jeunes compte toujours."
+          ],
+          "mots": [
+            "pension"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Les pensions de plus de 2 000 euros perdent la double indexation",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "La double indexation était un avantage.",
+            "Elle donnait deux augmentations au lieu d'une.",
+            "Elle est supprimée pour les pensions au-dessus de 2 000 euros."
+          ],
+          "mots": [
+            "pension",
+            "index"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Les périodes de maladie et de chômage comptent encore",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Ces périodes s'appellent des périodes assimilées.",
+            "Elles comptent toujours pour votre carrière.",
+            "Il faut 156 jours pour valider une année complète.",
+            "Jusqu'à 5 jours manquants peuvent être rattrapés."
+          ],
+          "mots": [
+            "pension"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "La réforme touche plus les femmes que les hommes",
+          "phrases": [
+            "Le Bureau fédéral du Plan a fait un calcul.",
+            "Le risque de pauvreté des femmes pensionnées passe de 7,5 à 7,9 sur 100.",
+            "Pour les hommes, il ne bouge presque pas."
+          ],
+          "mots": [
+            "bureau-du-plan"
+          ],
+          "sources": [
+            "S24"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas ce que le conclave décidera",
+          "phrases": [
+            "Les pensions coûtent environ 73 milliards d'euros par an.",
+            "C'est la moitié de la sécurité sociale.",
+            "C'est donc un très gros morceau du budget.",
+            "Aucune nouvelle mesure n'est décidée au 31 août 2026."
+          ],
+          "mots": [
+            "pension",
+            "securite-sociale"
+          ],
+          "sources": [
+            "S06"
+          ]
+        }
+      ],
+      "sources": [
+        "S07",
+        "S24",
+        "S06"
+      ]
+    },
+    {
+      "id": "vous-etudiez",
+      "titre": "Vous étudiez",
+      "picto": "livre",
+      "resume": [
+        "L'inscription à l'université coûte beaucoup plus cher.",
+        "Les étudiants boursiers ne paient toujours rien.",
+        "Un nouveau prix moyen existe pour les familles moyennes."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Le minerval plein est passé à 1 194 euros",
+          "quand": "Depuis la rentrée 2026.",
+          "phrases": [
+            "Le minerval est le prix de l'inscription.",
+            "Le prix plein est maintenant de 1 194 euros par an.",
+            "Le gouvernement dit que le prix n'avait plus bougé depuis 2011."
+          ],
+          "mots": [
+            "minerval"
+          ],
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Il y a 4 prix différents",
+          "quand": "Depuis la rentrée 2026.",
+          "phrases": [
+            "Si vous êtes boursier, vous payez 0 euro.",
+            "Si vous êtes de condition modeste, vous payez 375 euros.",
+            "Si votre famille a un revenu moyen, vous payez 835 euros.",
+            "Sinon, vous payez 1 194 euros.",
+            "Le prix dépend de l'avertissement-extrait de rôle de votre famille."
+          ],
+          "mots": [
+            "minerval"
+          ],
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Une aide de 2 000 euros arrive en 2027",
+          "quand": "Prévu pour 2027.",
+          "phrases": [
+            "Cette aide s'appelle le DIES.",
+            "Elle donne 2 000 euros pour payer les études.",
+            "Elle est réservée aux personnes qui habitent en Belgique.",
+            "Les étudiants européens qui n'habitent pas ici paieront plus."
+          ],
+          "mots": [],
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Les écoles reçoivent moins d'argent",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "L'argent de fonctionnement des écoles n'est pas indexé en 2026.",
+            "Cela veut dire moins d'argent en vrai.",
+            "Les écoles doivent faire des choix."
+          ],
+          "mots": [
+            "index"
+          ],
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas si le prix va encore monter",
+          "phrases": [
+            "La Fédération Wallonie-Bruxelles doit encore économiser jusqu'en 2029.",
+            "Le conclave fédéral ne décide pas du minerval.",
+            "C'est une décision séparée."
+          ],
+          "mots": [
+            "minerval"
+          ],
+          "sources": [
+            "S25"
+          ]
+        }
+      ],
+      "sources": [
+        "S25"
+      ]
+    },
+    {
+      "id": "vous-travaillez-a-votre-compte",
+      "titre": "Vous travaillez à votre compte",
+      "picto": "valise",
+      "resume": [
+        "Vous êtes mieux protégé après un accouchement.",
+        "Les pénalités de retard baissent.",
+        "Certains avantages fiscaux pourraient disparaître."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "2 trimestres sans cotisation après un accouchement",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Avant, c'était 1 trimestre.",
+            "Maintenant, c'est 2 trimestres.",
+            "Vous gardez le droit de déduire votre pension libre complémentaire."
+          ],
+          "mots": [
+            "cotisation",
+            "independant"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Le statut d'étudiant-entrepreneur est plus simple",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Les plafonds plus hauts deviennent définitifs.",
+            "Si vous êtes diplômé hors du mois de juin, vous gardez le statut.",
+            "Vous le gardez pendant tout le trimestre."
+          ],
+          "mots": [
+            "independant"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Les pénalités de retard baissent",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Si vous payez vos cotisations en retard, vous payez une pénalité.",
+            "Cette pénalité est réduite.",
+            "Le but est d'aider les petites entreprises en difficulté."
+          ],
+          "mots": [
+            "cotisation"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Certains dividendes sont plus taxés",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "La taxe sur certains dividendes passe de 15 à 18 pour 100.",
+            "Cette taxe touche certains dividendes de petites sociétés.",
+            "Il est utilisé par beaucoup de dirigeants de petites sociétés.",
+            "L'État espère 300 millions d'euros d'ici 2029."
+          ],
+          "mots": [],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Les sociétés de management pourraient être visées",
+          "quand": "Proposé en juillet 2026.",
+          "phrases": [
+            "Le CD&V veut fermer certains avantages fiscaux.",
+            "Il parle des sociétés de management.",
+            "Il parle aussi des droits d'auteur.",
+            "Le gouvernement n'a pas encore décidé."
+          ],
+          "mots": [],
+          "sources": [
+            "S10"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Le calcul des cotisations pourrait devenir mensuel",
+          "quand": "À l'étude.",
+          "phrases": [
+            "Aujourd'hui, les cotisations se calculent par trimestre.",
+            "Un calcul par mois est à l'étude.",
+            "Le paiement resterait par trimestre."
+          ],
+          "mots": [
+            "cotisation"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas quelles niches seront fermées",
+          "phrases": [
+            "Plusieurs avantages fiscaux sont sur la table.",
+            "Le conclave choisira lesquels fermer.",
+            "Chaque parti défend des choses différentes."
+          ],
+          "mots": [],
+          "sources": [
+            "S10",
+            "S14"
+          ]
+        }
+      ],
+      "sources": [
+        "S07",
+        "S10",
+        "S14"
+      ]
+    },
+    {
+      "id": "vous-avez-un-petit-revenu",
+      "titre": "Vous avez un petit revenu",
+      "picto": "panier",
+      "resume": [
+        "Certaines choses vont coûter plus cher.",
+        "Les bas salaires gagneront environ 50 euros net en plus en 2028.",
+        "Les taxes sur la consommation touchent plus les petits budgets."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Les bas salaires gagneront environ 50 euros en plus",
+          "quand": "En 2028.",
+          "phrases": [
+            "Une cotisation spéciale sur votre salaire sera divisée par 2.",
+            "Le bonus à l'emploi augmente aussi.",
+            "Ensemble, cela fait environ 50 euros net en plus par mois."
+          ],
+          "mots": [
+            "cotisation"
+          ],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Vous payez un peu plus chez le médecin",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Le ticket modérateur augmente.",
+            "C'est la partie que vous payez vous-même.",
+            "Le statut BIM protège toujours les petits revenus."
+          ],
+          "mots": [
+            "ticket-moderateur",
+            "bim"
+          ],
+          "sources": [
+            "S21"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Plusieurs taxes montent",
+          "quand": "En 2026 et en 2027.",
+          "phrases": [
+            "La TVA sur les engrais et les pesticides passe de 6 à 21 pour 100.",
+            "Les accises sur l'essence et le mazout montent.",
+            "Un colis venant hors d'Europe coûte 2 euros de plus.",
+            "La taxe d'avion passe de 5 à 7 euros le 1er janvier 2027."
+          ],
+          "mots": [
+            "tva",
+            "accise"
+          ],
+          "sources": [
+            "S07",
+            "S13"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Votre commune reçoit moins d'argent",
+          "quand": "Budget wallon 2026.",
+          "phrases": [
+            "La Wallonie donne moins d'argent aux communes.",
+            "Les communes doivent trouver l'argent ailleurs.",
+            "Elles peuvent augmenter les taxes communales."
+          ],
+          "mots": [],
+          "sources": [
+            "S16",
+            "S15"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Une hausse de la TVA est possible mais bloquée",
+          "quand": "Discuté en 2026.",
+          "phrases": [
+            "Augmenter la TVA rapporte vite de l'argent.",
+            "Mais la TVA touche plus les petits budgets.",
+            "Le MR dit non à une hausse générale de la TVA."
+          ],
+          "mots": [
+            "tva"
+          ],
+          "sources": [
+            "S14"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "On ne sait pas si les protections seront assez fortes",
+          "phrases": [
+            "En Belgique, 16 personnes sur 100 risquent la pauvreté.",
+            "Cela fait plus de 1 million et 900 mille personnes.",
+            "Les protections coûtent de l'argent à l'État.",
+            "Le conclave devra choisir."
+          ],
+          "mots": [],
+          "sources": [
+            "S26"
+          ]
+        }
+      ],
+      "sources": [
+        "S07",
+        "S21",
+        "S13",
+        "S16",
+        "S15",
+        "S14",
+        "S26"
+      ]
+    },
+    {
+      "id": "vous-travaillez-dans-un-service-public",
+      "titre": "Vous travaillez dans un service public",
+      "picto": "batiment",
+      "resume": [
+        "Votre salaire a été indexé en septembre 2026.",
+        "Certains services reçoivent plus de personnel.",
+        "D'autres services vont devoir faire avec moins."
+      ],
+      "blocs": [
+        {
+          "statut": "decide",
+          "titre": "Votre salaire a monté de 2 pour 100",
+          "quand": "Depuis septembre 2026.",
+          "phrases": [
+            "Les prix ont assez monté pour déclencher l'index.",
+            "Les salaires publics ont monté de 2 pour 100.",
+            "Mais la règle de l'index en centimes limite les hauts salaires."
+          ],
+          "mots": [
+            "index",
+            "index-centimes"
+          ],
+          "sources": [
+            "S27"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Les flexi-jobs entrent dans les administrations",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Un flexi-job est un petit travail en plus.",
+            "Il est maintenant autorisé dans les services publics.",
+            "Il reste volontaire."
+          ],
+          "mots": [
+            "flexi-job"
+          ],
+          "sources": [
+            "S12"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "377 agents de contrôle arrivent",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Ces agents contrôlent la fraude fiscale et sociale.",
+            "L'État crée aussi un parquet financier.",
+            "La Justice reçoit 600 millions d'euros pour ses bâtiments."
+          ],
+          "mots": [],
+          "sources": [
+            "S07"
+          ]
+        },
+        {
+          "statut": "decide",
+          "titre": "Dans les écoles, les règles de maladie changent",
+          "quand": "Depuis 2026.",
+          "phrases": [
+            "Les enseignants ont 15 jours payés à 100 pour 100.",
+            "Après ces 15 jours, le salaire tombe à 60 pour 100.",
+            "Sans certificat, on peut s'absenter 3 jours par an au maximum.",
+            "Environ 270 enseignants détachés retournent en classe."
+          ],
+          "mots": [],
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "statut": "pas-decide",
+          "titre": "Les budgets de fonctionnement pourraient ne plus être indexés",
+          "quand": "Proposé le 29 juillet 2026.",
+          "phrases": [
+            "David Clarinval propose de ne plus indexer les budgets publics.",
+            "Les salaires resteraient indexés.",
+            "Le reste perdrait de la valeur chaque année."
+          ],
+          "mots": [
+            "index"
+          ],
+          "sources": [
+            "S14"
+          ]
+        },
+        {
+          "statut": "on-ne-sait-pas",
+          "titre": "Couper dans les services peut coûter cher",
+          "phrases": [
+            "Moins de contrôleurs, c'est moins d'argent récupéré.",
+            "Moins d'informatique, c'est des dossiers plus lents.",
+            "On appelle cela couper pour perdre.",
+            "La Cour des comptes a déjà signalé ce risque."
+          ],
+          "mots": [
+            "cour-des-comptes"
+          ],
+          "sources": [
+            "S18",
+            "S03"
+          ]
+        }
+      ],
+      "sources": [
+        "S27",
+        "S12",
+        "S07",
+        "S25",
+        "S14",
+        "S18",
+        "S03"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "description": "Les 3 façons possibles de faire le budget. Aucune n'est décidée."
+  },
+  "intro": [
+    "Le gouvernement doit trouver 10 milliards d'euros.",
+    "Il peut le faire de 3 façons différentes.",
+    "Personne ne sait encore laquelle il va choisir.",
+    "Le plus probable est un mélange des 3."
+  ],
+  "choix": [
+    {
+      "id": "economies",
+      "lettre": "A",
+      "picto": "ciseaux",
+      "titre": "L'État dépense moins",
+      "resume": [
+        "Le gouvernement coupe surtout dans les dépenses.",
+        "Il crée peu de nouveaux impôts."
+      ],
+      "comment": [
+        "Il dépense moins pour faire fonctionner l'État.",
+        "Il économise sur les soins de santé.",
+        "Il économise sur le chômage.",
+        "Il économise sur la maladie de longue durée.",
+        "Il supprime des aides et des avantages."
+      ],
+      "qui_le_veut": [
+        "La N-VA et le MR défendent cette façon de faire."
+      ],
+      "consequences_bonnes": [
+        "Les partis de droite sont d'accord.",
+        "C'est simple à expliquer aux marchés financiers."
+      ],
+      "consequences_mauvaises": [
+        "Vooruit et Les Engagés risquent de dire non.",
+        "Les CPAS devront payer à la place de l'État.",
+        "Les gens malades et sans emploi sont les plus touchés.",
+        "Moins de fonctionnaires, c'est moins d'argent récupéré contre la fraude."
+      ],
+      "a_surveiller": [
+        "Regardez si le gouvernement donne un objectif d'économies à chaque ministère.",
+        "Regardez si vous devez payer plus chez le médecin.",
+        "Regardez si les CPAS reçoivent de l'aide."
+      ],
+      "sources": [
+        "S01",
+        "S14"
+      ]
+    },
+    {
+      "id": "melange",
+      "lettre": "B",
+      "picto": "balance",
+      "titre": "L'État économise et taxe un peu plus",
+      "resume": [
+        "Le gouvernement coupe dans les dépenses.",
+        "Il crée aussi quelques nouvelles taxes."
+      ],
+      "comment": [
+        "Il économise sur les dépenses, comme dans le choix A.",
+        "Il ferme des avantages fiscaux.",
+        "Il change les règles des flexi-jobs.",
+        "Il taxe un peu plus les gros patrimoines.",
+        "Il protège les petits revenus avec des aides."
+      ],
+      "qui_le_veut": [
+        "Vooruit et Les Engagés veulent des taxes sur les gros patrimoines.",
+        "Le CD&V veut fermer les avantages fiscaux."
+      ],
+      "consequences_bonnes": [
+        "L'effort est mieux partagé.",
+        "Certaines taxes rapportent vite de l'argent."
+      ],
+      "consequences_mauvaises": [
+        "Le MR dit non aux taxes sur le patrimoine.",
+        "Les nouvelles taxes sont difficiles à calculer.",
+        "Les protections pour les petits revenus coûtent cher.",
+        "Beaucoup de petites taxes rendent le système compliqué."
+      ],
+      "a_surveiller": [
+        "Regardez qui paie vraiment la nouvelle taxe.",
+        "Regardez ce qui reste après avoir payé les protections.",
+        "Regardez si le Conseil d'État est d'accord."
+      ],
+      "sources": [
+        "S01",
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "id": "report",
+      "lettre": "C",
+      "picto": "sablier",
+      "titre": "L'État remet la décision à plus tard",
+      "resume": [
+        "Le gouvernement n'arrive pas à se mettre d'accord.",
+        "Il annonce un chiffre sans dire comment il l'atteindra."
+      ],
+      "comment": [
+        "Il prolonge des mesures qui existent déjà.",
+        "Il compte sur de l'argent non dépensé.",
+        "Il vend des biens de l'État.",
+        "Il inscrit des montants sans dire à quoi ils correspondent.",
+        "Il promet des réformes pour plus tard."
+      ],
+      "qui_le_veut": [
+        "Personne ne le défend ouvertement.",
+        "C'est ce qui arrive quand les partis n'arrivent pas à choisir."
+      ],
+      "consequences_bonnes": [
+        "Le gouvernement ne tombe pas tout de suite."
+      ],
+      "consequences_mauvaises": [
+        "Le budget arrive en retard au Parlement.",
+        "L'État fonctionne avec des douzièmes provisoires.",
+        "L'Union européenne peut réagir.",
+        "Les agences de notation peuvent baisser encore la note de la Belgique.",
+        "Il faudra recommencer l'effort en 2027."
+      ],
+      "a_surveiller": [
+        "Regardez s'il y a un tableau année par année.",
+        "Regardez s'il y a beaucoup de mesures à faire une seule fois.",
+        "Regardez les mots à déterminer et groupe de travail."
+      ],
+      "sources": [
+        "S01",
+        "S30",
+        "S31"
+      ]
+    }
+  ],
+  "deja_dans_les_comptes": {
+    "titre": "Attention : une partie du travail n'est pas faite",
+    "phrases": [
+      "Dans les comptes de l'État, il y a déjà des montants sans explication.",
+      "On les appelle des mesures non réparties.",
+      "En 2027, cela fait 1 milliard et 415 millions d'euros.",
+      "En 2029, cela fait 2 milliards et 192 millions d'euros.",
+      "Le conclave doit d'abord expliquer cet argent.",
+      "Ce n'est donc pas un effort en plus.",
+      "C'est un effort déjà compté."
+    ],
+    "sources": [
+      "S03"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "accueil": {
+    "titre": "Le conclave budgétaire expliqué simplement",
+    "intro": [
+      "Bonjour.",
+      "Ce site parle de l'argent de l'État belge.",
+      "En septembre 2026, le gouvernement va se réunir.",
+      "Cette réunion s'appelle le conclave.",
+      "Les ministres vont décider le budget de 2027.",
+      "Au 31 août 2026, ils n'ont encore rien décidé."
+    ],
+    "encadre": {
+      "titre": "Ce site est écrit en langage simple",
+      "phrases": [
+        "Les phrases sont courtes.",
+        "Les mots difficiles sont expliqués.",
+        "Vous pouvez agrandir le texte.",
+        "Vous pouvez écouter la page."
+      ]
+    },
+    "trois_choses": {
+      "titre": "3 choses à savoir",
+      "items": [
+        { "picto": "piece", "titre": "Le gouvernement cherche 10 milliards d'euros", "phrases": ["Il veut y arriver avant la fin de 2029.", "Cela fait environ 840 euros par personne."] },
+        { "picto": "question", "titre": "Rien n'est encore décidé", "phrases": ["Beaucoup de mesures existent déjà depuis 2026.", "Elles viennent d'un accord de novembre 2025.", "Il ne faut pas les confondre avec le nouveau budget."] },
+        { "picto": "calendrier", "titre": "Les décisions arrivent en octobre", "phrases": ["Le conclave commence vers le 21 septembre.", "Le budget doit arriver au Parlement le 15 octobre."] }
+      ]
+    }
+  },
+  "le_conclave": {
+    "titre": "C'est quoi le conclave ?",
+    "sections": [
+      { "picto": "reunion", "titre": "Une longue réunion",
+        "phrases": ["Le conclave est une réunion des ministres.", "Ils se retrouvent pendant plusieurs jours.", "Parfois, ils travaillent la nuit.", "Ils ne sortent pas avant d'être d'accord."] },
+      { "picto": "piece", "titre": "Ils décident où va l'argent",
+        "phrases": ["L'État gagne de l'argent avec les impôts.", "L'État dépense de l'argent pour les soins, les écoles et les pensions.", "Le conclave décide combien on prend et combien on donne."] },
+      { "picto": "trou", "titre": "Cette année, il manque de l'argent",
+        "phrases": ["L'État dépense plus qu'il ne gagne.", "Ce manque s'appelle le déficit.", "En 2027, il manquera environ 35 milliards d'euros.", "Cela fait environ 3 000 euros par personne."] },
+      { "picto": "europe", "titre": "L'Europe surveille la Belgique",
+        "phrases": ["L'Union européenne fixe des règles.", "Elle surveille la Belgique depuis juillet 2024.", "Elle demande de réduire le trou avant 2029.", "Si la Belgique ne fait rien, elle risque une amende."] },
+      { "picto": "attention", "titre": "Un accord n'est pas encore une loi",
+        "phrases": ["Après le conclave, il reste du travail.", "Le gouvernement écrit les documents du budget.", "La Cour des comptes donne son avis.", "Le Parlement vote.", "Ensuite seulement, les règles changent vraiment."] },
+      { "picto": "calendrier", "titre": "Cela peut prendre du retard",
+        "phrases": ["L'an dernier, le budget est arrivé très en retard.", "Il devait arriver le 15 octobre 2025.", "Il est arrivé le 28 janvier 2026.", "Le Parlement l'a voté le 19 mars 2026."] }
+      ]
+  },
+  "comment_c_est_fait": {
+    "titre": "Comment ce site est fait",
+    "sections": [
+      { "picto": "livre", "titre": "Les règles que nous suivons",
+        "phrases": [
+          "Nous écrivons 1 idée par phrase.",
+          "Nous faisons des phrases courtes.",
+          "Nous expliquons les mots difficiles.",
+          "Nous écrivons les nombres en chiffres.",
+          "Nous évitons les pourcentages.",
+          "Nous n'utilisons pas d'images de style.",
+          "Nous disons toujours d'où vient l'information."
+        ] },
+      { "picto": "coche", "titre": "Nos 3 étiquettes",
+        "phrases": [
+          "Chaque information porte une étiquette.",
+          "C'est décidé veut dire : le gouvernement a dit oui.",
+          "Ce n'est pas encore décidé veut dire : quelqu'un l'a proposé.",
+          "On ne sait pas veut dire : personne ne peut le dire aujourd'hui."
+        ] },
+      { "picto": "attention", "titre": "Ce site n'a pas le logo européen",
+        "phrases": [
+          "Il existe un logo européen Facile à lire.",
+          "Pour l'utiliser, il faut une relecture.",
+          "Cette relecture est faite par des personnes en situation de handicap intellectuel.",
+          "Cette relecture n'a pas été faite ici.",
+          "Nous ne mettons donc pas ce logo.",
+          "Nous suivons les règles, mais nous ne disons pas que le site est validé."
+        ] },
+      { "picto": "loupe", "titre": "Une confusion que nous corrigeons",
+        "phrases": [
+          "Beaucoup de textes mélangent deux accords.",
+          "Le premier accord date du 24 novembre 2025.",
+          "Il concerne le budget de 2026.",
+          "Le deuxième accord n'existe pas encore.",
+          "C'est celui du conclave de l'automne 2026.",
+          "Sur ce site, chaque mesure dit de quel accord elle vient."
+        ] },
+      { "picto": "outils", "titre": "Comment le site est construit",
+        "phrases": [
+          "Le texte est rangé dans des fichiers de données.",
+          "Un petit programme fabrique les pages.",
+          "Le site n'utilise aucun service extérieur.",
+          "Il ne dépose aucun cookie.",
+          "Il ne suit pas les visiteurs."
+        ] },
+      { "picto": "personne", "titre": "Qui a écrit ce site",
+        "phrases": [
+          "La recherche et le texte sont faits par Claude, d'Anthropic.",
+          "L'éditeur du site reste anonyme.",
+          "Ce site n'appartient à aucun parti.",
+          "Ce site n'appartient à aucune administration."
+        ] }
+    ],
+    "limites": {
+      "titre": "Ce que ce site ne fait pas",
+      "phrases": [
+        "Ce site ne donne pas de conseil personnel.",
+        "Ce site ne dit pas pour qui voter.",
+        "Ce site ne remplace pas votre mutuelle, votre syndicat ou votre CPAS.",
+        "Les informations s'arrêtent au 31 août 2026."
+      ]
+    }
+  }
+}

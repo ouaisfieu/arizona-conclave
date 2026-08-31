@@ -1,0 +1,43 @@
+{
+  "nom": "Arizona Conclave",
+  "titre_court": "Le conclave expliqué simplement",
+  "baseline": "Le gouvernement belge va décider un nouveau budget. Voici ce que cela peut changer pour vous.",
+  "description": "Site en langage FALC sur le conclave budgétaire fédéral belge de l'automne 2026. Ce qui est décidé, ce qui n'est pas encore décidé, et ce qui peut changer pour vous. Phrases courtes, mots expliqués, gros texte.",
+  "url": "https://ouaisfieu.github.io/arizona-conclave/",
+  "repo": "https://github.com/ouaisfieu/arizona-conclave",
+  "lien_usba": "https://dl.ouaisfi.eu/usba/",
+  "arrete": "2026-08-31",
+  "date_conclave": "2026-09-21",
+  "date_echeance": "2026-10-13",
+  "date_depot": "2026-10-15",
+  "population": "11 millions et 900 mille",
+  "statuts": {
+    "decide": {
+      "label": "C'est décidé",
+      "picto": "coche",
+      "explication": "Le gouvernement a déjà dit oui. Cela va arriver."
+    },
+    "pas-decide": {
+      "label": "Ce n'est pas encore décidé",
+      "picto": "question",
+      "explication": "Quelqu'un l'a proposé. Le gouvernement n'a pas encore dit oui ou non."
+    },
+    "on-ne-sait-pas": {
+      "label": "On ne sait pas",
+      "picto": "attention",
+      "explication": "Personne ne peut le dire aujourd'hui. Il faut attendre."
+    }
+  },
+  "menu": [
+    { "url": "", "titre": "Accueil", "picto": "maison" },
+    { "url": "le-conclave/", "titre": "C'est quoi le conclave ?", "picto": "question" },
+    { "url": "pour-vous/", "titre": "Ce qui change pour vous", "picto": "personne" },
+    { "url": "les-chiffres/", "titre": "Les chiffres du futur", "picto": "graphique" },
+    { "url": "les-3-choix/", "titre": "Les 3 choix possibles", "picto": "balance" },
+    { "url": "le-calendrier/", "titre": "Ce qui va se passer", "picto": "calendrier" },
+    { "url": "la-carte/", "titre": "La carte du dossier", "picto": "carte" },
+    { "url": "les-mots/", "titre": "Les mots difficiles", "picto": "livre" },
+    { "url": "les-infos/", "titre": "D'où viennent les infos", "picto": "loupe" },
+    { "url": "comment-c-est-fait/", "titre": "Comment ce site est fait", "picto": "outils" }
+  ]
+}

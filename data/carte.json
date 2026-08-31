@@ -1,0 +1,30 @@
+{
+  "_meta": { "description": "La carte du dossier. Une suite d'étapes reliées, du haut vers le bas." },
+  "intro": [
+    "Voici comment tout est relié.",
+    "Lisez du haut vers le bas.",
+    "Chaque case vous emmène vers une page."
+  ],
+  "etapes": [
+    { "id": "europe", "picto": "europe", "titre": "1. L'Europe fixe une limite",
+      "phrases": ["L'Union européenne surveille la Belgique depuis 2024.", "Elle demande de réduire le trou avant 2029."],
+      "lien": "les-mots/#pde", "lien_texte": "Lire ce que veut dire cette surveillance",
+      "cote": { "picto": "regle", "titre": "La limite de dépenses", "phrases": ["Les dépenses ne peuvent pas monter de plus de 2,5 pour 100 en 2027."] } },
+    { "id": "chiffres", "picto": "graphique", "titre": "2. Les experts calculent le trou",
+      "phrases": ["Le Comité de monitoring calcule ce qui se passe sans décision.", "Il trouve un trou de 30 milliards pour 2027.", "Le Bureau du Plan propose plus de 250 idées."],
+      "lien": "les-chiffres/", "lien_texte": "Voir les chiffres du futur",
+      "cote": { "picto": "loupe", "titre": "Les contrôleurs", "phrases": ["La Cour des comptes vérifie si les chiffres sont justes.", "Elle a déjà corrigé de gros écarts."] } },
+    { "id": "gouvernement", "picto": "reunion", "titre": "3. Les 5 partis ne sont pas d'accord",
+      "phrases": ["Le gouvernement réunit 5 partis.", "La N-VA et le MR veulent surtout économiser.", "Vooruit et Les Engagés veulent aussi taxer les gros patrimoines.", "Le CD&V veut fermer des avantages fiscaux."],
+      "lien": "les-3-choix/", "lien_texte": "Voir les 3 choix possibles",
+      "cote": { "picto": "groupe", "titre": "Les syndicats", "phrases": ["Les syndicats veulent un autre budget.", "Ils décident le 8 septembre comment agir."] } },
+    { "id": "conclave", "picto": "sablier", "titre": "4. Le conclave décide",
+      "phrases": ["Les ministres s'enferment pour se mettre d'accord.", "Cela devrait commencer vers le 21 septembre 2026.", "Au 31 août 2026, rien n'est décidé."],
+      "lien": "le-calendrier/", "lien_texte": "Voir le calendrier",
+      "cote": { "picto": "batiment", "titre": "Le Parlement", "phrases": ["Une décision du conclave n'est pas encore une loi.", "Le Parlement doit voter."] } },
+    { "id": "vous", "picto": "personne", "titre": "5. Cela change quelque chose pour vous",
+      "phrases": ["Le budget touche votre salaire.", "Il touche vos soins de santé.", "Il touche votre pension et vos études."],
+      "lien": "pour-vous/", "lien_texte": "Voir ce qui change pour vous",
+      "cote": null }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "_meta": {
+    "aujourdhui": "2026-08-31",
+    "description": "Ce qui va se passer. statut = fait | aujourdhui | prevu | pas-sur"
+  },
+  "intro": [
+    "Voici les dates importantes.",
+    "Certaines dates sont sûres.",
+    "D'autres dates viennent de la presse.",
+    "Elles peuvent changer."
+  ],
+  "etapes": [
+    {
+      "date": "2026-07-10",
+      "statut": "fait",
+      "picto": "coche",
+      "titre": "Le gouvernement choisit un objectif",
+      "phrases": [
+        "Le gouvernement décide de trouver 10 milliards d'euros.",
+        "Il veut y arriver avant la fin de 2029.",
+        "Il ne dit pas encore comment."
+      ],
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "statut": "fait",
+      "picto": "coche",
+      "titre": "Un premier accord est signé",
+      "phrases": [
+        "Le gouvernement décide 3 choses.",
+        "Le temps de travail pourra être calculé sur 1 an.",
+        "Les parents reçoivent 5 jours de congé par enfant.",
+        "La taxe d'avion passe de 5 à 7 euros."
+      ],
+      "sources": [
+        "S13"
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "statut": "fait",
+      "picto": "groupe",
+      "titre": "Les syndicats se préparent",
+      "phrases": [
+        "Les syndicats disent qu'ils vont agir à la rentrée.",
+        "Ils disent que la question de la grève générale sera posée.",
+        "Rien n'est encore décidé."
+      ],
+      "sources": [
+        "S32"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "statut": "aujourdhui",
+      "picto": "point",
+      "titre": "Aujourd'hui",
+      "phrases": [
+        "Rien n'est décidé pour le budget 2027.",
+        "Tout ce qui suit peut encore changer."
+      ],
+      "sources": []
+    },
+    {
+      "date": "2026-09-04",
+      "statut": "prevu",
+      "picto": "reunion",
+      "titre": "Le gouvernement se remet au travail",
+      "phrases": [
+        "C'est le premier conseil des ministres après l'été."
+      ],
+      "sources": [
+        "S33"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "statut": "prevu",
+      "picto": "groupe",
+      "titre": "Les syndicats décident",
+      "phrases": [
+        "La FGTB réunit son comité fédéral.",
+        "Les syndicats choisissent comment agir cet automne.",
+        "Ils peuvent décider une grève générale."
+      ],
+      "sources": [
+        "S32"
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "statut": "prevu",
+      "picto": "batiment",
+      "titre": "Le Parlement reprend",
+      "phrases": [
+        "C'est la première séance de la Chambre après l'été."
+      ],
+      "sources": [
+        "S33"
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "statut": "pas-sur",
+      "picto": "reunion",
+      "titre": "Le conclave commence",
+      "phrases": [
+        "Les ministres se réunissent pour décider le budget.",
+        "Cette date vient de la presse.",
+        "Aucun document officiel ne donne de date précise."
+      ],
+      "sources": [
+        "S13",
+        "S02"
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "statut": "pas-sur",
+      "picto": "calendrier",
+      "titre": "Le gouvernement veut avoir fini",
+      "phrases": [
+        "C'est le deuxième mardi d'octobre.",
+        "Cette date vient de la presse.",
+        "Ce n'est pas une obligation légale."
+      ],
+      "sources": [
+        "S02",
+        "S34"
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "statut": "prevu",
+      "picto": "batiment",
+      "titre": "Le budget doit arriver au Parlement",
+      "phrases": [
+        "C'est la date prévue par la loi.",
+        "L'an dernier, le budget est arrivé le 28 janvier.",
+        "Le retard est donc possible."
+      ],
+      "sources": [
+        "S01",
+        "S30"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "statut": "prevu",
+      "picto": "coche",
+      "titre": "Le Parlement doit voter le budget",
+      "phrases": [
+        "Si le vote n'a pas lieu, l'État utilise les douzièmes provisoires.",
+        "L'État dépense alors chaque mois un douzième du budget de l'année d'avant."
+      ],
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "date": "2028-12-31",
+      "statut": "prevu",
+      "picto": "bouclier",
+      "titre": "L'Europe arrête une facilité pour l'armée",
+      "phrases": [
+        "Aujourd'hui, l'Europe accepte que la Belgique dépense plus pour son armée.",
+        "Cette facilité s'arrête après 2028.",
+        "Le budget belge devra alors payer seul."
+      ],
+      "sources": [
+        "S35"
+      ]
+    },
+    {
+      "date": "2029-12-31",
+      "statut": "prevu",
+      "picto": "europe",
+      "titre": "La Belgique doit avoir réduit son trou",
+      "phrases": [
+        "C'est la date fixée par l'Union européenne.",
+        "Si la Belgique n'y arrive pas, elle risque une amende."
+      ],
+      "sources": [
+        "S04"
+      ]
+    }
+  ]
+}
